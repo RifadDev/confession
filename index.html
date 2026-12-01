@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Little Story About Us</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@500&family=Playfair+Display:ital,wght@0,500;1,500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/animations.css"><link rel="stylesheet" href="css/responsive.css">
+</head><body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<main>
+<section id="s1" class="sec hero night" aria-labelledby="h1">
+ <div class="stars" aria-hidden="true"></div>
+ <p class="small stag">A LITTLE MESSAGE FOR YOU</p>
+ <h1 id="h1" class="stag">Hey, Khanza...</h1>
+ <p class="sub stag">I have something special I want to tell you.</p>
+ <p class="tag stag" data-cfg="openingMessage"></p>
+ <button class="btn stag" id="openBtn">Open My Story ♥</button>
+ <p class="foot stag">Made with a little courage and a lot of feelings.</p>
+</section>
+<div id="story" hidden>
+<section id="s2" class="sec scene" aria-labelledby="h2"><div class="wrap">
+ <h2 id="h2" class="rv">Where It All Began</h2><p class="sub rv">Every story has a beginning. Ours started somewhere unexpected.</p>
+ <ol class="timeline">
+  <li class="rv card"><h3>One Random Day</h3><p>Awalnya kita hanya bertemu secara random ketika sedang bermain Roblox.</p></li>
+  <li class="rv card"><h3>A Map Called Antartika</h3><p>Siapa sangka sebuah pertemuan sederhana di map Antartika bisa menjadi awal dari cerita yang berarti.</p></li>
+  <li class="rv card"><h3>An Unexpected Connection</h3><p>Awalnya tidak ada yang istimewa. Hanya dua orang yang tidak tahu bahwa pertemuan random itu akan menjadi sesuatu yang lebih bermakna.</p></li>
+ </ol>
+ <p class="quote rv">Funny how a random game can introduce you to someone who eventually becomes part of your everyday life.</p></div></section>
+<section id="s3" class="sec warm" aria-labelledby="h3"><div class="wrap">
+ <div class="deco" aria-hidden="true"><span>✿</span><span>♥</span><span>❀</span><span>♥</span></div>
+ <h2 id="h3" class="rv">Somehow, You Became Special</h2><p class="sub rv">Little by little, you became part of my everyday life.</p>
+ <div class="card glass prose">
+  <p class="rv">Awalnya semuanya terasa biasa saja.</p><p class="rv">Kita hanya menghabiskan waktu bersama, bermain, ngobrol, dan melewati hari seperti biasanya.</p><p class="rv">Tapi entah sejak kapan, aku mulai merasa nyaman dengan kehadiranmu.</p><p class="rv">Hal-hal kecil yang mungkin terlihat sederhana ternyata menjadi sesuatu yang aku tunggu-tunggu.</p><p class="rv">Hari-hari terasa menyenangkan ketika ada kamu di dalamnya.</p><p class="rv">Dan tanpa sadar, kamu mulai menjadi bagian dari keseharianku.</p></div></div></section>
+<section id="s4" class="sec night scene" aria-labelledby="h4"><div class="stars" aria-hidden="true"></div><div class="wrap">
+ <h2 id="h4" class="rv">Then, Something Changed...</h2><p class="sub rv">Sometimes, distance makes us realize what truly matters.</p>
+ <div class="card glass dark prose">
+  <p class="rv">Namun, ada saat ketika kamu mulai sibuk dengan kegiatanmu sendiri.</p><p class="rv">Aku mengerti bahwa setiap orang punya kesibukan dan dunianya masing-masing.</p><p class="rv">Tapi di saat itulah aku mulai menyadari sesuatu.</p><p class="rv">Aku mulai merasa kehilangan momen-momen kecil yang biasanya kita lewati bersama.</p><p class="rv">Aku mulai merindukan percakapan sederhana kita.</p><p class="rv">Dan ternyata, kehadiranmu sudah menjadi sesuatu yang jauh lebih berarti daripada yang aku sadari sebelumnya.</p></div>
+ <div class="pause"></div><p class="quote rv">That's when I realized...</p><p class="big rv slow" data-cfg="mainConfessionLine">I had fallen in love with you.</p></div></section>
+<section id="s5" class="sec warm" aria-labelledby="h5"><div class="wrap">
+ <h2 id="h5" class="rv">A Letter For Khanza</h2>
+ <button class="env" id="env" aria-expanded="false" aria-label="Tap to open your letter"><span class="flap"></span><span class="seal">♥</span><span class="hint">Tap to open your letter</span></button>
+ <article class="paper" id="paper" aria-live="polite" hidden></article>
+ <button class="btn ghost" id="again" hidden>Read Again</button></div></section>
+<section id="s6" class="sec love" aria-labelledby="h6"><div class="deco" aria-hidden="true"><span>♥</span><span>✿</span><span>♥</span><span>✧</span><span>❀</span></div><div class="wrap">
+ <p class="small rv">There's One Thing I Want To Ask You...</p><div class="glow" aria-hidden="true">♥</div>
+ <h2 id="h6" class="rv">Khanza, Would You Give Me A Chance To Be Someone Special In Your Life?</h2><p class="sub rv">I just want to know if you feel the same way.</p>
+ <div class="choices" id="choices"><button class="btn" id="yes">Yes, I'd Love To ♥</button><button class="btn ghost" id="time">I Need Some Time</button></div>
+ <div class="reply card glass" id="yesBox" hidden tabindex="-1"><h3 data-cfg="yesMessage"></h3><p>Khanza, thank you for giving me a chance.</p><p>I hope this is the beginning of many beautiful memories together.</p><button class="btn" id="more">One More Thing...</button></div>
+ <div class="reply card glass" id="timeBox" hidden tabindex="-1"><h3 data-cfg="timeMessage"></h3><p>Take all the time you need, Khanza.</p><p>I don't want you to feel pressured. I'm just happy that I got the courage to tell you how I feel.</p><p>Whatever your answer is, I will respect it.</p><button class="btn ghost" id="more2">Continue</button></div></div></section>
+<section id="s7" class="sec night scene" aria-labelledby="h7"><div class="stars" aria-hidden="true"></div><div class="wrap">
+ <div class="glow" aria-hidden="true">♥</div><h2 id="h7" class="rv">Whatever Happens...</h2>
+ <p class="rv">Whatever happens after this, I'm glad that our paths crossed.</p><p class="rv">Who would've thought that a random game in Antartika could create a story worth remembering?</p><p class="rv">Thank you for being part of my little story, Khanza.</p>
+ <p class="quote rv">Some stories begin with a random encounter.<br>Maybe ours is one of them.</p>
+ <p class="sign rv">With love,<br><span data-cfg="senderName"></span> ♥</p>
+ <button class="btn" id="restart">Read Our Story Again</button></div></section>
+</div></main>
+<div class="player"><button id="music" aria-label="Play music" aria-pressed="false">♪</button><span class="viz" aria-hidden="true"><i></i><i></i><i></i><i></i></span><input id="vol" type="range" min="0" max="1" step=".05" value=".5" aria-label="Volume"></div>
+<script src="js/config.js"></script><script src="js/script.js"></script>
+</body></html>
